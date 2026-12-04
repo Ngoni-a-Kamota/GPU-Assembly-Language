@@ -54,6 +54,6 @@ To build a Python tool that steps through short 8086 programs one instruction at
 
 Source code, test programs and hand traces will be added as we build the project.
 
-## Tools
+## Tools 
 
 Python and free tools only. Software only, no hardware. Runs on a student laptop with no admin priviledges required
