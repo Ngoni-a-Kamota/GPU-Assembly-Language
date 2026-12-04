@@ -24,8 +24,7 @@ National University of Science and Technology (NUST), Department of Computer Sci
 | Patrick Mutesva | N02643611L |
 | Ellen Rudo Fushai | N02640389E |
 | Simango Nyashadzashe | N02644235S |
-| _[add member 14]_ | _[reg. no.]_ |
-| _[add member 15]_ | _[reg. no.]_ |
+|Ndhlela Ruth| N02643574X |
 
 ## Research question
 
