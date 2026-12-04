@@ -4,7 +4,7 @@
 **Assignment 1: Research Project Scoping**
 National University of Science and Technology (NUST), Department of Computer Science
 
-**Group:** Group 6 (Topic 6: Assembly language)
+**Group: ** Group 6 (Topic 6: Assembly language)
 **Organisation (case):** NUST and other state universities and polytechnics
 
 ## Group members
