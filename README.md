@@ -13,7 +13,7 @@ National University of Science and Technology (NUST), Department of Computer Sci
 | --- | --- |
 | Mitchelle Ncube (Thandeka) | N02640594W |
 | Albertina Khalezha | N02640273M |
-| Rumbidzai Vito | N02644426W |
+| Rumbidzai Vito |N02644426W |
 | Ngonidzashe A Kamota | N02649806L |
 | Clayton Pise | N02640210T |
 | Christnancia T Manjeya | N02640243F |
